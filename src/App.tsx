@@ -295,13 +295,13 @@ export default function App() {
         <div className="mx-auto flex max-w-[1360px] items-center justify-between gap-4 px-4 py-3.5 sm:px-6 lg:px-8">
           <div className="flex items-center gap-3 min-w-0">
             <img
-              src="/assets/aistudio/NAFA_bulat_394a1e1b.png"
-              alt="Logo NAFA"
-              className="h-9 w-9 shrink-0 rounded-full object-cover"
+              src="/assets/aistudio/vowsss_logo_transparent.png"
+              alt="Logo VOWSSS DIGITAL"
+              className="h-9 w-auto shrink-0 object-contain"
             />
             <div className="min-w-0">
               <h1 className="truncate text-base font-bold tracking-tight text-neutral-950 sm:text-lg">
-                NAFA INVOICE GENERATOR
+                VOWSSS DIGITAL
               </h1>
               <p className="truncate text-xs font-medium text-neutral-600">
                 Digital Invitation Bukti Pembayaran

@@ -13,7 +13,7 @@ interface InvoiceSheetProps {
   sheetRef?: React.Ref<HTMLDivElement>;
 }
 
-export const NAFA_LOGO_URL = '/assets/aistudio/NAFA_bulat_394a1e1b.png';
+export const BRAND_LOGO_URL = '/assets/aistudio/vowsss_logo_transparent.png';
 
 export const InvoiceSheet: React.FC<InvoiceSheetProps> = ({
   form,
@@ -66,13 +66,12 @@ export const InvoiceSheet: React.FC<InvoiceSheetProps> = ({
         }}
       >
         <img
-          src={NAFA_LOGO_URL}
-          alt="Logo NAFA Digital Invitation"
+          src={BRAND_LOGO_URL}
+          alt="Logo VOWSSS DIGITAL"
           style={{
-            width: '88px',
-            height: '88px',
-            borderRadius: '9999px',
-            objectFit: 'cover',
+            height: '84px',
+            width: 'auto',
+            objectFit: 'contain',
             display: 'block',
             marginBottom: '12px',
           }}
@@ -87,7 +86,7 @@ export const InvoiceSheet: React.FC<InvoiceSheetProps> = ({
             lineHeight: 1.2,
           }}
         >
-          NAFA INVOICE
+          VOWSSS DIGITAL
         </h1>
         <p
           style={{
